@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+  background-color: #141414; 
+  color: #fff;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;     
+  top: 0;              
+  left: 0;
+  width: 100%;        
+  z-index: 1000;
+}
+
+.logo {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #e50914; /* Netflix red */
+  letter-spacing: 1px;
+}
+
+/* ===== Dropdown Style ===== */
+.filter-dropdown {
+  padding: 8px 14px;
+  background-color: #141414;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+/* On hover / focus */
+.filter-dropdown:hover,
+.filter-dropdown:focus {
+  border-color: #e50914;
+}
+
+/* Option Style */
+.filter-dropdown option {
+  background-color: #000;
+  color: white;
+}

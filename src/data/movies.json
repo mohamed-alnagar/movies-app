@@ -1,0 +1,281 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "type": "movie",
+    "year": 2010,
+    "genre": "Sci-Fi",
+    "rating": 8.8,
+    "image": "https://melies.co/img/poster/quantum-nomads-shhqvw.webp"
+  },
+  {
+    "id": 2,
+    "title": "The Dark Knight",
+    "type": "movie",
+    "year": 2008,
+    "genre": "Action",
+    "rating": 9.0,
+    "image": "https://melies.co/img/poster/the-codebreakers-curse-shjs5p.webp"
+  },
+  {
+    "id": 3,
+    "title": "Interstellar",
+    "type": "movie",
+    "year": 2014,
+    "genre": "Adventure",
+    "rating": 8.6,
+    "image": "https://melies.co/img/poster/the-threadweavers-shhqya.webp"
+  },
+
+  {
+    "id": 4,
+    "title": "Breaking Bad",
+    "type": "tvshow",
+    "year": 2008,
+    "genre": "Crime",
+    "rating": 9.5,
+    "image": "https://melies.co/img/poster/the-inheritance-sgq8um.webp"
+  },
+  {
+    "id": 5,
+    "title": "Game of Thrones",
+    "type": "tvshow",
+    "year": 2011,
+    "genre": "Fantasy",
+    "rating": 9.2,
+    "image": "https://melies.co/img/poster/the-syndicate-shi075.webp"
+  },
+  {
+    "id": 6,
+    "title": "The Matrix",
+    "type": "movie",
+    "year": 1999,
+    "genre": "Sci-Fi",
+    "rating": 8.7,
+    "image": "https://melies.co/img/poster/pixels-big-adventure-shhrcc.webp"
+  },
+
+  {
+    "id": 7,
+    "title": "The Last Horizon",
+    "type": "tvshow",
+    "year": 2020,
+    "genre": "Fantasy",
+    "rating": 8.9,
+    "image": "https://melies.co/img/poster/the-last-horizon-shhqwi.webp"
+  },
+  {
+    "id": 8,
+    "title": "The Mnemonic Code",
+    "type": "tvshow",
+    "year": 2021,
+    "genre": "Thriller",
+    "rating": 8.4,
+    "image": "https://melies.co/img/poster/the-mnemonic-code-shhrh7.webp"
+  },
+  {
+    "id": 9,
+    "title": "The Syndicate II",
+    "type": "tvshow",
+    "year": 2023,
+    "genre": "Drama",
+    "rating": 8.6,
+    "image": "https://melies.co/img/poster/the-syndicate-shi075.webp"
+  },
+
+  {
+    "id": 10,
+    "title": "Quantum Shadows",
+    "type": "movie",
+    "year": 2019,
+    "genre": "Sci-Fi",
+    "rating": 8.8,
+    "image": "https://melies.co/img/poster/quantum-nomads-shhqvw.webp"
+  },
+  {
+    "id": 11,
+    "title": "Crimson Empire",
+    "type": "tvshow",
+    "year": 2022,
+    "genre": "Fantasy",
+    "rating": 8.7,
+    "image": "https://melies.co/img/poster/the-threadweavers-shhqya.webp"
+  },
+  {
+    "id": 12,
+    "title": "Pixel Adventures",
+    "type": "tvshow",
+    "year": 2018,
+    "genre": "Animation",
+    "rating": 8.1,
+    "image": "https://melies.co/img/poster/pixels-big-adventure-shhrcc.webp"
+  },
+
+  {
+    "id": 13,
+    "title": "The Infinite Loop",
+    "type": "tvshow",
+    "year": 2024,
+    "genre": "Sci-Fi",
+    "rating": 9.0,
+    "image": "https://melies.co/img/poster/the-codebreakers-curse-shjs5p.webp"
+  },
+  {
+    "id": 14,
+    "title": "Shadow Realm",
+    "type": "tvshow",
+    "year": 2021,
+    "genre": "Fantasy",
+    "rating": 8.5,
+    "image": "https://melies.co/img/poster/the-syndicate-shi075.webp"
+  },
+  {
+    "id": 15,
+    "title": "Dreamcatcher",
+    "type": "movie",
+    "year": 2023,
+    "genre": "Mystery",
+    "rating": 8.3,
+    "image": "https://melies.co/img/poster/the-threadweavers-shhqya.webp"
+  },
+
+  {
+    "id": 16,
+    "title": "Silent Whispers",
+    "type": "movie",
+    "year": 2022,
+    "genre": "Horror",
+    "rating": 7.9,
+    "image": "https://melies.co/img/poster/the-inheritance-sgq8um.webp"
+  },
+  {
+    "id": 17,
+    "title": "Laugh Factory",
+    "type": "tvshow",
+    "year": 2019,
+    "genre": "Comedy",
+    "rating": 8.0,
+    "image": "https://melies.co/img/poster/pixels-big-adventure-shhrcc.webp"
+  },
+  {
+    "id": 18,
+    "title": "Midnight Signals",
+    "type": "movie",
+    "year": 2021,
+    "genre": "Thriller",
+    "rating": 8.4,
+    "image": "https://melies.co/img/poster/the-mnemonic-code-shhrh7.webp"
+  },
+
+  {
+    "id": 19,
+    "title": "Frozen Kingdom",
+    "type": "tvshow",
+    "year": 2018,
+    "genre": "Fantasy",
+    "rating": 8.1,
+    "image": "https://melies.co/img/poster/the-last-horizon-shhqwi.webp"
+  },
+  {
+    "id": 20,
+    "title": "Cyber Streets",
+    "type": "movie",
+    "year": 2020,
+    "genre": "Sci-Fi",
+    "rating": 8.7,
+    "image": "https://melies.co/img/poster/quantum-nomads-shhqvw.webp"
+  },
+  {
+    "id": 21,
+    "title": "The Broken Mirror",
+    "type": "movie",
+    "year": 2017,
+    "genre": "Drama",
+    "rating": 7.8,
+    "image": "https://melies.co/img/poster/the-syndicate-shi075.webp"
+  },
+
+  {
+    "id": 22,
+    "title": "Mindscape",
+    "type": "movie",
+    "year": 2023,
+    "genre": "Psychological",
+    "rating": 8.9,
+    "image": "https://melies.co/img/poster/the-threadweavers-shhqya.webp"
+  },
+  {
+    "id": 23,
+    "title": "Hidden Truth",
+    "type": "tvshow",
+    "year": 2022,
+    "genre": "Mystery",
+    "rating": 8.6,
+    "image": "https://melies.co/img/poster/the-inheritance-sgq8um.webp"
+  },
+  {
+    "id": 24,
+    "title": "Neon City",
+    "type": "movie",
+    "year": 2021,
+    "genre": "Action",
+    "rating": 8.2,
+    "image": "https://melies.co/img/poster/the-codebreakers-curse-shjs5p.webp"
+  },
+
+  {
+    "id": 25,
+    "title": "Ocean Depths",
+    "type": "movie",
+    "year": 2015,
+    "genre": "Documentary",
+    "rating": 8.3,
+    "image": "https://melies.co/img/poster/pixels-big-adventure-shhrcc.webp"
+  },
+  {
+    "id": 26,
+    "title": "Galactic Wars",
+    "type": "tvshow",
+    "year": 2020,
+    "genre": "Sci-Fi",
+    "rating": 9.1,
+    "image": "https://melies.co/img/poster/quantum-nomads-shhqvw.webp"
+  },
+  {
+    "id": 27,
+    "title": "Legends of Terra",
+    "type": "tvshow",
+    "year": 2023,
+    "genre": "Fantasy",
+    "rating": 8.9,
+    "image": "https://melies.co/img/poster/the-last-horizon-shhqwi.webp"
+  },
+
+  {
+    "id": 28,
+    "title": "Firestorm Protocol",
+    "type": "movie",
+    "year": 2024,
+    "genre": "Action",
+    "rating": 8.5,
+    "image": "https://melies.co/img/poster/the-codebreakers-curse-shjs5p.webp"
+  },
+  {
+    "id": 29,
+    "title": "Eternal Echoes",
+    "type": "movie",
+    "year": 2020,
+    "genre": "Romance",
+    "rating": 7.9,
+    "image": "https://melies.co/img/poster/the-threadweavers-shhqya.webp"
+  },
+  {
+    "id": 30,
+    "title": "Haunted Valley",
+    "type": "tvshow",
+    "year": 2021,
+    "genre": "Horror",
+    "rating": 8.2,
+    "image": "https://melies.co/img/poster/the-inheritance-sgq8um.webp"
+  }
+]
